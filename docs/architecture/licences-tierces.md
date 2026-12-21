@@ -53,7 +53,7 @@ licenses`, ci-dessous), pas seulement en mettant à jour le chiffre une fois
 de plus.
 
 80 paquets résolus au total : 66 MIT, 6 Apache-2.0, 1 BSD-2-Clause, 3 ISC,
-1 0BSD, 1 **OFL-1.1** (`@fontsource/dejavu-sans@5.3.0`), 1 **MPL-2.0**
+1 0BSD, 1 **OFL-1.1** (`@fontsource/dejavu-sans@5.3.1`), 1 **MPL-2.0**
 (`axe-core@4.13.0`) et 1 `UNLICENSED` (ce dépôt). Aucune licence non
 permissive **côté production** ; les deux exceptions concernent uniquement
 l'outillage et les tests, jamais le livrable navigateur — voir les décisions
@@ -81,7 +81,7 @@ un jour vers une dépendance de production.
 
 ### Exception documentée — `@fontsource/dejavu-sans` (OFL-1.1)
 
-`@fontsource/dejavu-sans@5.3.0` est une devDependency utilisée uniquement par
+`@fontsource/dejavu-sans@5.3.1` est une devDependency utilisée uniquement par
 deux preuves Playwright de reflow React C5. Les deux WOFF2 requis sont lus par
 le processus de test, vérifiés par SHA-256 puis injectés dans la page de test ;
 ils ne sont importés par aucun fichier produit et ne figurent pas dans le
