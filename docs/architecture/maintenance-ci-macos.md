@@ -34,3 +34,25 @@ En cas d'absence de relance automatique :
 
 Le filtre précis et ses raisons sont dans `tools/macos-runner-rerun.mjs` ; le
 contrat du workflow est dans `tools/macos-runner-rerun-workflow.mjs`.
+
+## Machines macOS et échéance
+
+Les deux jobs macOS requis de `ci.yml` tournent sur `macos-15-intel` : le 22
+décembre 2026, GitHub manquait de machines Apple Silicon (`macos-15`), et un job
+requis sans machine empêche toute fusion. `nightly-integration.yml` et
+`nx-migrations.yml` restent sur `macos-15`, car ils ne bloquent aucune fusion.
+
+GitHub retire toutes les images macOS 15, Intel et Apple Silicon,
+[le 29 novembre 2027](https://github.com/actions/runner-images/issues/15456).
+Leur abandon commence le 2 août 2027, et des coupures d'essai sont prévues du
+1er au 24 novembre. Avant le 1er novembre 2027 :
+
+1. choisissez la machine suivante des deux jobs requis : `macos-26-intel`, ou
+   `macos-26` (Apple Silicon) si ses jobs trouvent de nouveau une machine sans
+   attendre. Passez la nightly et `nx-migrations.yml` à `macos-26` ;
+2. essayez-la d'abord sur une branche, avec
+   `gh workflow run ci.yml --ref <branche>` : les deux jobs doivent être verts ;
+3. changez la valeur partout dans la même PR : les trois workflows,
+   `publication-durability.contract.json`, `publication-durability.mjs`, leurs
+   tests et l'ADR-0035. `check:publication-durability` et `check:library-setup`
+   restent rouges tant que tout ne concorde pas.
