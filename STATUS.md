@@ -1,6 +1,6 @@
 # STATUS — cmz-platform
 
-> **Généré automatiquement** par `tools/generate-status.mjs` le 2026-12-14.
+> **Généré automatiquement** par `tools/generate-status.mjs` le 2026-12-26.
 > Ne pas éditer manuellement — lancer `node tools/generate-status.mjs` pour régénérer.
 
 > Ces métriques décrivent le volume historique de la reconstruction Angular/SEOS.
