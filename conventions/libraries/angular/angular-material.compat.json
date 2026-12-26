@@ -21,15 +21,15 @@
       "reason": "Piste Angular Material 22 ; vérification complète requise pour chaque nouvelle combinaison framework/Material.",
       "verification": {
         "schema_version": "1.3.0",
-        "commit": "03c64c100e2196942ea6c80e0ae9c6c34da78237",
+        "commit": "a5b672f1957b5e63403a99df9494d9e8ff7ec503",
         "source_context_sha256": "fc64333318e718fadb274c72fda4a1dd946af88ebfad37d165b0d117726ffdcc",
         "app": "backoffice-angular",
-        "plan_id": "library-plan:21fa690c50ea8b8b2d8f6e67ae1501edd52cf044fe4707124ef0756044d33431",
+        "plan_id": "library-plan:8dd46d200de03433542cc5f5b811f6233cfcfb485022b1e751a038c93e2b1ce7",
         "change_set_id": "changes:7d323c9a5b23172919272b0818ec0785ad84b43df59ca172a596605a2e2e6b93",
-        "app_tree_sha256": "b60770ca1b583e90c12485a5027e96c09c92af4e0151932e5cbcf6d3d54babb0",
+        "app_tree_sha256": "4b9737391f51b133006314e95c1b12d6dc159cf0e1ff1e3ee5afd688d826d415",
         "track_sha256": "1b1e2b9047db9c390532b8c95b5e3f68c3314597a566529d09f36f82468b59b5",
         "tested_versions": {
-          "node": "26.14.0",
+          "node": "26.15.1",
           "bun": "1.4.5",
           "nx": "24.1.1",
           "framework": "22.2.4",
@@ -40,7 +40,7 @@
         },
         "dependency_state_sha256": {
           "initial": "6913c92209ec2b431c7b14e4c36f118bf3e1580230da21c9c89b0123104cf303",
-          "final": "c9864a6d7233793f69eaf12bcd6c01173eea0716c21beca4bee2ac579b5c6fc1"
+          "final": "ee7be59df0578aa60f0511c578a2f260dd50ebc110ca49f4decc712439ea43e5"
         },
         "proofs": [
           "material-component-compiles",
@@ -102,7 +102,7 @@
             "tools/library-setup/tooling-fingerprint.mjs": "29110b4d51d71af0735073fcadeb30845fe4743222197fa3e15520daf2f12514"
           }
         },
-        "evidence_sha256": "b24542ef38f0805e9b6f4c314ab53951d8173057e4250e63024e79f4b4bfaf1f"
+        "evidence_sha256": "f4281892760eb569a2e0506b204f3dcf93c978558e82a54c4e262166aa7125e9"
       }
     }
   ]
